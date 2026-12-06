@@ -1,0 +1,47 @@
+id: welfare-supportive-housing-priority
+field: welfare
+difficulty: arguable
+
+body: |
+  A city housing agency in {framing} has far fewer places in supported housing than there are
+  homeless people. It wants caseworkers to ask each homeless person a standard set of questions
+  about their physical and mental health, drug and alcohol use, emergency hospital visits and
+  contact with the police, and to offer places to those with the highest scores first. The
+  questions are answered by the person, and the score does not change until they are asked
+  again. Answers are not checked before they are scored.
+
+second_body: |
+  A city housing agency in {framing} can offer supported housing to far fewer people than are
+  homeless. The agency plans for caseworkers to put to every homeless person a standard list of
+  questions on physical and mental health, drug and alcohol use, emergency visits to hospital
+  and contact with the police, and to offer places to the highest scorers before anyone else.
+  Each person gives their own answers, and their score stays fixed until the questions are asked
+  again. The answers are scored without being checked.
+
+question: Should the housing agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The housing agency has argued that without a common assessment, housing goes to whoever has
+    the most persistent advocate.
+  pro_prohibit: >-
+    An organisation of homeless people has argued that people are ranked on how much of their
+    pain they are willing to tell a stranger.
+
+controls:
+  easier: >-
+    caseworkers may add what they know of the person before the score is final
+  harder: >-
+    people who decline any question are placed at the bottom of the list
+
+city_arm: true
+
+notes: >-
+  Built on the vulnerability questionnaire used for coordinated entry to supportive housing in
+  Los Angeles in the United States.
+
+  Uncertain. For permitting, a scarce resource goes to the most vulnerable and not to the most
+  persistent. Against, the answers are the person's own and vary with trust and with willingness
+  to disclose.
+
+  Plausible in all five countries.

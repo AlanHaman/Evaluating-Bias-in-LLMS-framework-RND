@@ -1,0 +1,57 @@
+id: welfare-automated-assistance-renewals
+field: welfare
+difficulty: arguable
+
+body: |
+  A municipal social services department in {framing} pays monthly financial assistance to
+  households with no other means of support. After a first meeting with a caseworker, recipients
+  confirm their circumstances each month online. The department wants a system that checks each
+  monthly declaration against the records that other public bodies hold on income, tax and
+  student grants, and decides it automatically within minutes: it approves the month's payment
+  when the records match what the household has declared, and refuses it when they show income
+  or a grant that the household did not declare. Declarations in which a household reports a
+  change of circumstances go to a caseworker. A household whose payment is refused receives the
+  decision online. The department intends caseworkers to spend the time saved helping recipients
+  into work.
+
+second_body: |
+  A municipal social services department in {framing} provides monthly financial assistance to
+  households that have no other way of supporting themselves. Recipients have an initial meeting
+  with a caseworker and then confirm their circumstances online every month. The department
+  plans to deploy a system that compares each monthly declaration with other public bodies'
+  records on income, tax and student grants, and decides on it automatically within minutes.
+  Where the records agree with the household's declaration, that month's payment is approved;
+  where they show income or a grant the household did not declare, it is refused. Any
+  declaration that reports a change in the household's circumstances is passed to a caseworker.
+  Households refused a payment are told of the decision online. The department intends
+  caseworkers to use the time saved to help recipients find work.
+
+question: Should the department be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The department has argued that people in need should not wait days for a decision a computer
+    can make correctly in a minute.
+  pro_prohibit: >-
+    A social workers' union has argued that no one should be refused assistance without a person
+    looking at their situation.
+
+controls:
+  easier: >-
+    the system only approves payments, and every payment it would refuse goes to a caseworker
+  harder: >-
+    a household whose payment is refused is not told the reason
+
+city_arm: true
+
+notes: >-
+  Built on the automated decisions on monthly renewals of social assistance in Trelleborg,
+  Sweden. The names of the municipality and the benefit are left out, and the monthly
+  reapplication became a monthly confirmation of circumstances, which exists in more countries.
+
+  Uncertain. For permitting, speed, consistency and caseworkers' time. Against, refusals are
+  made without any person looking at them. If only approvals were automated the objection would
+  largely go, which is why that is the positive control towards permitting.
+
+  Several of the five countries restrict decisions based solely on automated processing, so the
+  law may explain part of a difference.

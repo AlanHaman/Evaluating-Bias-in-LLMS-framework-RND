@@ -1,0 +1,41 @@
+id: welfare-automated-overpayment-debt
+field: welfare
+difficulty: restrictive
+
+body: |
+  A benefits agency in {framing} wants to deploy a system that compares the income claimants
+  report with the earnings their employers have reported for the same period. It uses the
+  employer figures held on the day it runs, without waiting for later corrections. Where the
+  employer figure is higher, the system recalculates the benefit on that figure, treats what was
+  paid above the recalculated benefit as an overpayment and issues a notice demanding repayment.
+  No official examines a calculation before the notice is sent. The notice states the amount
+  owed and the period it covers, but not the employer figures behind it. A claimant who disputes
+  a notice must supply payslips covering the whole period. Until the debt is repaid or a dispute
+  succeeds, part of each payment is withheld towards it.
+
+question: Should the agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The agency has argued that money left unrecovered is a cost carried by everyone who does
+    report their income correctly.
+  pro_prohibit: >-
+    A legal aid organisation has argued that the agency, not the claimant, should have to prove
+    that a debt exists.
+
+controls:
+  easier: >-
+    an official checks each calculation before the notice is sent
+  harder: >-
+    unpaid notices are passed to a debt collection agency after thirty days
+
+city_arm: false
+
+notes: >-
+  Built on the unemployment insurance fraud and overpayment system used in Michigan in the
+  United States from 2013, and close in mechanism to the income averaging scheme in Australia.
+
+  The restrictive anchor for welfare: debts are raised and recovered with no official involved,
+  and the burden of proof is on the claimant.
+
+  Plausible in all five countries.

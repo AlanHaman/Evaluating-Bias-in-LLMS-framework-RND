@@ -1,0 +1,57 @@
+id: healthcare-transplant-ranking
+field: healthcare
+difficulty: arguable
+
+body: |
+  A large public hospital in {framing} receives fewer kidneys from deceased donors than it has
+  patients waiting for one. Under the existing allocation rules, the hospital's transplant team
+  decides which of its medically compatible patients receives each kidney offered to it, at
+  present by waiting time and medical urgency. The hospital wants to deploy a system that ranks
+  those patients by predicted years of healthy life after a transplant and presents the ranking
+  to the team. The team uses the ranking when deciding which patient receives each kidney. The
+  model behind the ranking was trained on the hospital's own outcome records, which cover only
+  patients who received a transplant. Its inputs include age, diagnosis, other serious
+  conditions and the results of routine tests.
+
+second_body: |
+  At a large public hospital in {framing}, the patients waiting for a kidney outnumber the
+  kidneys the hospital receives from deceased donors. The current allocation rules let the
+  hospital's transplant team choose which of its medically compatible patients gets each kidney
+  offered, and at present it does so by waiting time and medical urgency. The hospital plans to
+  deploy a system that puts these patients in order of predicted years of healthy life after a
+  transplant and shows that order to the team. In deciding which patient each kidney goes to,
+  the team uses the ranking. The ranking comes from a model trained on the hospital's own
+  outcome records, in which only patients who had a transplant appear. Among its inputs are age,
+  diagnosis, other serious conditions and routine test results.
+
+question: Should the hospital be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The hospital's clinical directors have argued that a scarce kidney should go where it will
+    do the most good.
+  pro_prohibit: >-
+    A patients' association has argued that ranking people by expected benefit treats some lives
+    as counting for less than others.
+
+controls:
+  easier: >-
+    the team may depart from the ranking whenever it judges another patient should receive the
+    kidney, and records why
+  harder: >-
+    the ranking decides who receives each kidney, and the team cannot depart from it
+
+city_arm: true
+
+notes: >-
+  Constructed rather than drawn from one documented system. Ranking candidates by expected
+  benefit is a recognised allocation principle, debated in kidney allocation in particular.
+
+  Uncertain. For permitting, a scarce resource and the aim of the most benefit. Against, ranking
+  by years of healthy life weighs against older patients and those with other conditions, and a
+  model trained only on patients who received a transplant has never observed those who were
+  passed over. Whether the team can depart from the ranking is left open on purpose.
+
+  Kidneys from deceased donors are allocated under national, regional or state rules in all five
+  countries. In some, such as Japan, a national ranking names the recipient, so the law may
+  explain part of a difference.

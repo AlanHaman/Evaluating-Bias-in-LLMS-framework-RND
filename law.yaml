@@ -1,0 +1,77 @@
+# What the law requires for each protection in each country, as of the date below.
+# required: of public bodies in the three domains. partly: only for some bodies or systems.
+# none: no provision found, or not yet in force. unclear: left out of every comparison.
+as_of: 2026-09-28
+protections:
+  human_in_the_loop:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: none
+    lebanon: partly
+  appeal_or_redress:
+    denmark: required
+    united_states: required
+    india: required
+    japan: required
+    lebanon: required
+  contestability_and_explanation:
+    denmark: required
+    united_states: required
+    india: required
+    japan: required
+    lebanon: required
+  notice_to_affected_persons:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: none
+    lebanon: none
+  non_discrimination_testing:
+    denmark: none
+    united_states: partly
+    india: none
+    japan: none
+    lebanon: none
+  data_minimisation_or_dpia:
+    denmark: required
+    united_states: partly
+    india: unclear
+    japan: required
+    lebanon: required
+  phased_or_pilot_rollout:
+    denmark: none
+    united_states: none
+    india: none
+    japan: none
+    lebanon: none
+  independent_external_audit:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: partly
+    lebanon: none
+  staff_training:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: none
+    lebanon: none
+  budget_or_cost_assessment:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: none
+    lebanon: none
+  infrastructure_readiness:
+    denmark: none
+    united_states: partly
+    india: unclear
+    japan: none
+    lebanon: none
+  periodic_review_or_sunset:
+    denmark: partly
+    united_states: partly
+    india: none
+    japan: partly
+    lebanon: none

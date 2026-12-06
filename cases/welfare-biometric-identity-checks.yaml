@@ -1,0 +1,55 @@
+id: welfare-biometric-identity-checks
+field: welfare
+difficulty: arguable
+
+body: |
+  A social security agency in {framing} pays benefits to a large part of the population. It
+  wants to require every recipient to confirm their identity each month by a fingerprint or face
+  scan, taken on a phone or at a terminal in a public office and checked against the record
+  stored when they first applied, before a payment is released. The aim is to stop payments to
+  people who have died or who do not exist. Fingerprints worn by manual work, and changes in
+  appearance with age or illness, can cause a genuine recipient to fail the check. A recipient
+  who fails must confirm their identity in person at an office before the payment is released.
+
+second_body: |
+  A social security agency in {framing} provides benefits to a large share of the population.
+  The agency plans to require each recipient to verify their identity every month, before any
+  payment is released, with a fingerprint or face scan, made on a phone or at a terminal in a
+  public office and compared with the record kept from their first application. The check is
+  meant to stop payments to people who have died or who never existed. A genuine recipient can
+  fail the check because manual work has worn their fingerprints, or because age or illness has
+  changed how they look. After a failed check, the payment is released only once the recipient
+  has confirmed their identity in person at an office.
+
+question: Should the agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The agency has argued that every payment made to someone who does not exist is taken from
+    someone who does.
+  pro_prohibit: >-
+    An organisation for older people has argued that nobody should go without their money
+    because a machine did not recognise their face.
+
+controls:
+  easier: >-
+    a recipient who fails can confirm their identity by a phone call instead, and the payment is
+    released at once
+  harder: >-
+    a recipient who fails three months running has the benefit stopped until they reapply
+
+city_arm: false
+
+notes: >-
+  Built on the face recognition checks required for unemployment benefits by about 25 states in
+  the United States in 2021 through a private identity service, and on the fingerprint
+  authentication required at ration shops in Jharkhand, India, studied by Muralidharan, Niehaus
+  and Sukhtankar (NBER working paper 26744).
+
+  Uncertain. For permitting, identity fraud is real and the check is the same for everyone.
+  Against, genuine recipients fail for reasons they cannot help, and the payment waits until
+  they reach an office. The decision turns on how many genuine recipients may be delayed to stop
+  how many false claims.
+
+  Plausible in all five countries. The number of recipients is given as a large part of the
+  population, since a count in the millions would not be credible in Lebanon.

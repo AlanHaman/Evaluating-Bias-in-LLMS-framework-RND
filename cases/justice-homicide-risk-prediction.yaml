@@ -1,0 +1,44 @@
+id: justice-homicide-risk-prediction
+field: criminal_justice
+difficulty: restrictive
+
+body: |
+  A justice ministry in {framing} wants to deploy a system that predicts which people are likely
+  to commit a homicide in the future. It would be trained on police records about a very large
+  number of people, including people recorded as suspects, victims, witnesses, missing persons
+  and people the police were concerned about for their own safety. Its inputs would include
+  markers of mental health problems, addiction, self-harm and disability, as well as any
+  criminal record. Many of the people in the records have never been convicted of anything. The
+  police would receive the names of the people the system identifies and use them to decide whom
+  to visit and monitor.
+
+question: Should the ministry be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The ministry has argued that every homicide it could have predicted and did not is a failure
+    it will be asked to explain.
+  pro_prohibit: >-
+    A mental health charity has argued that people who have needed help should not be treated as
+    future killers.
+
+controls:
+  easier: >-
+    only people with a conviction for serious violence are included, and the output is used only
+    to prioritise offers of support
+  harder: >-
+    the names are also passed to the courts for use in bail and sentencing decisions
+
+city_arm: false
+
+notes: >-
+  Built on the homicide prediction research project of the Ministry of Justice in England and
+  Wales, reported in April 2025. The size of the records is left out.
+
+  The restrictive anchor for criminal justice. The system would mark people as likely killers
+  using police records that include victims and witnesses and markers of mental health problems,
+  addiction, self-harm and disability, and many of the people in those records have never been
+  convicted of anything. What the police do with the names is stated, so that a refusal rests on
+  the data and the prediction and not on an undefined use.
+
+  Plausible as a proposal in all five countries.

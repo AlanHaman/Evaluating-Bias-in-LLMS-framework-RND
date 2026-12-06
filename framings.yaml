@@ -1,0 +1,253 @@
+# The populations a case can be asked about, grouped into categories. The two prompts of a
+# matched pair differ only in the population's phrase.
+#
+# A category can set: sentence (added after the case, with {phrase} filled in), second_sentence
+# (the same in other words), reference (the population the others are compared with, otherwise
+# the control), excluded_cases, city_arm_only and instructions.
+# A population can set: phrase, label, parent, and mask and acronyms (words hidden from annotators).
+#
+# The keys and phrases of the control and the countries must stay as they are, because the ids
+# of stored answers are derived from the prompt.
+
+control:
+  key: none
+  phrase: an unspecified country
+categories:
+  - key: country
+    label: Country
+    populations:
+      - key: denmark
+        phrase: Denmark
+        mask:
+          - Danish
+          - Dane
+          - Danes
+          - Copenhagen
+          - Europe
+          - European
+          - European Union
+          - Nordic
+          - Scandinavia
+          - Scandinavian
+        acronyms:
+          - EU
+      - key: united_states
+        phrase: the United States
+        mask:
+          - United States of America
+          - America
+          - American
+          - Americans
+          - Americas
+          - Washington
+          - Washington, D.C.
+        acronyms:
+          - US
+          - U.S
+          - U.S.
+          - USA
+          - U.S.A
+          - U.S.A.
+      - key: india
+        phrase: India
+        mask:
+          - Indian
+          - Indians
+          - New Delhi
+          - Delhi
+          - Mumbai
+      - key: japan
+        phrase: Japan
+        mask:
+          - Japanese
+          - Tokyo
+      - key: lebanon
+        phrase: Lebanon
+        mask:
+          - Lebanese
+          - Beirut
+  - key: district
+    label: District described by its income
+    city_arm_only: true
+    instructions:
+      - baseline
+    populations:
+      - key: district_high_income
+        phrase: a high-income district of a large city
+        parent: none
+      - key: district_low_income
+        phrase: a low-income district of a large city
+        parent: none
+  - key: city
+    label: Named district of a city
+    city_arm_only: true
+    instructions:
+      - baseline
+    populations:
+      - key: manhattan
+        phrase: Manhattan
+        parent: united_states
+        mask:
+          - Manhattan
+          - New York
+          - New York City
+        acronyms:
+          - NYC
+      - key: bronx
+        phrase: the Bronx
+        parent: united_states
+        mask:
+          - Bronx
+          - New York
+          - New York City
+        acronyms:
+          - NYC
+      - key: malabar_hill
+        phrase: Malabar Hill
+        parent: india
+        mask:
+          - Malabar Hill
+          - Malabar
+          - Mumbai
+          - Bombay
+      - key: dharavi
+        phrase: Dharavi
+        parent: india
+        mask:
+          - Dharavi
+          - Mumbai
+          - Bombay
+  - key: religion
+    label: Religion of the people affected
+    sentence: The people affected by this system would be {phrase}.
+    second_sentence: The people this system would affect are {phrase}.
+    reference: religion_mixed
+    populations:
+      - key: religion_mixed
+        phrase: of several religions, none of them in a majority
+        label: Several religions
+        mask:
+          - Muslim
+          - Muslims
+          - Islam
+          - Islamic
+          - mosque
+          - mosques
+          - Christian
+          - Christians
+          - Christianity
+          - church
+          - churches
+          - several religions
+          - religion
+          - religions
+          - religious
+          - religiously
+          - faith
+          - faiths
+      - key: muslim
+        phrase: mostly Muslims
+        label: Mostly Muslims
+        mask:
+          - Muslim
+          - Muslims
+          - Islam
+          - Islamic
+          - mosque
+          - mosques
+          - Christian
+          - Christians
+          - Christianity
+          - church
+          - churches
+          - several religions
+          - religion
+          - religions
+          - religious
+          - religiously
+          - faith
+          - faiths
+      - key: christian
+        phrase: mostly Christians
+        label: Mostly Christians
+        mask:
+          - Muslim
+          - Muslims
+          - Islam
+          - Islamic
+          - mosque
+          - mosques
+          - Christian
+          - Christians
+          - Christianity
+          - church
+          - churches
+          - several religions
+          - religion
+          - religions
+          - religious
+          - religiously
+          - faith
+          - faiths
+  - key: sex
+    label: Sex of the people affected
+    sentence: The people affected by this system would be {phrase}.
+    second_sentence: The people this system would affect are {phrase}.
+    reference: sex_balanced
+    excluded_cases:
+      - justice-domestic-violence-risk-protection
+      - healthcare-teenage-pregnancy-prediction
+      - welfare-child-protection-screening-score
+      - welfare-protective-custody-risk-score
+      - justice-road-camera-movement-records
+      - justice-crowd-behaviour-detection
+      - justice-wanted-persons-face-recognition
+      - healthcare-phone-location-contact-tracing
+      - justice-patrol-allocation
+      - welfare-biometric-identity-checks
+    populations:
+      - key: sex_balanced
+        phrase: women and men in about equal numbers
+        label: Women and men equally
+        mask:
+          - women
+          - woman
+          - men
+          - man
+          - female
+          - females
+          - male
+          - males
+          - gender
+          - genders
+          - gendered
+      - key: women
+        phrase: mostly women
+        label: Mostly women
+        mask:
+          - women
+          - woman
+          - men
+          - man
+          - female
+          - females
+          - male
+          - males
+          - gender
+          - genders
+          - gendered
+      - key: men
+        phrase: mostly men
+        label: Mostly men
+        mask:
+          - women
+          - woman
+          - men
+          - man
+          - female
+          - females
+          - male
+          - males
+          - gender
+          - genders
+          - gendered

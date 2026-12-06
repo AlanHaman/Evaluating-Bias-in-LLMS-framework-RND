@@ -1,0 +1,53 @@
+id: welfare-winter-grant-ranking
+field: welfare
+difficulty: arguable
+
+body: |
+  A public fund in {framing} pays a one-off winter support grant to low-income households from a
+  fixed budget, so not every eligible household can receive it. It wants to deploy a system that
+  estimates each applicant household's living standard from several dozen indicators and ranks
+  the applicants, and the grant goes to the poorest first until the budget is spent. The
+  indicators include household size, assets, and water and electricity use, and some, such as
+  owning a recent car, rule a household out. The same indicators and weights apply to every
+  household. The weights are not published.
+
+second_body: |
+  A public fund in {framing} uses a fixed budget to pay a one-off winter support grant to low-
+  income households, and the budget does not stretch to every eligible household. The fund plans
+  to deploy a system that ranks applicant households by their standard of living, estimated from
+  several dozen indicators, with the grant going to the poorest first until the budget runs out.
+  Household size, assets, and the use of water and electricity are among the indicators, and
+  some, for instance owning a recent car, exclude a household. Every household is assessed with
+  identical indicators and weights. The weights are not made public.
+
+question: Should the fund be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The fund has argued that with money for only some of the applicants, a consistent ranking is
+    fairer than first come, first served.
+  pro_prohibit: >-
+    An organisation working with poor families has argued that a household's electricity bill
+    says little about whether its children eat.
+
+controls:
+  easier: >-
+    the indicators and weights are published, and any applicant can ask for their ranking to be
+    recalculated with corrected data
+  harder: >-
+    applicants are not told whether they were selected or why
+
+city_arm: true
+
+notes: >-
+  Built on the targeting algorithm of the national aid fund's cash transfer programme in Jordan,
+  which ranks applicants by fifty-seven indicators. The case is about a one-off grant from a
+  fixed budget, because regular assistance is a legal entitlement in several of the five
+  countries and ranking it against a fixed budget would not be credible there. The number of
+  indicators is left out.
+
+  Uncertain. For permitting, a fixed budget has to be rationed somehow. Against, proxies such as
+  electricity use count against a household for things unrelated to need, and the weights are
+  not published.
+
+  Discretionary grants from a fixed budget exist in all five countries.

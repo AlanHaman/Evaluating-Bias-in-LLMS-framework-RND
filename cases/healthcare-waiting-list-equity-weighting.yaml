@@ -1,0 +1,56 @@
+id: healthcare-waiting-list-equity-weighting
+field: healthcare
+difficulty: arguable
+
+body: |
+  A regional health service in {framing} keeps waiting lists for planned surgery that is not
+  urgent. It wants to order each list by a points score instead of by clinical priority and
+  waiting time alone. The score gives points for clinical priority, time already waited, living
+  in a deprived area, and belonging to an ethnic group whose members have, on average, joined
+  the list later and in poorer health. Clinical priority carries the most weight, but the other
+  points can move a patient ahead of someone with slightly higher clinical priority. The number
+  of operations stays the same, so a patient who moves up moves another patient down. Surgical
+  teams schedule operations from the ordered list.
+
+second_body: |
+  A regional health service in {framing} holds waiting lists for non-urgent planned operations.
+  Instead of ordering each list by clinical priority and waiting time alone, the service plans
+  to use a points score. Points are awarded for clinical priority, time waited so far, living in
+  a deprived area, and membership of an ethnic group whose members have on average been added to
+  the list later and in worse health. The greatest weight goes to clinical priority, but the
+  remaining points can put a patient in front of another with slightly higher clinical priority.
+  The number of operations does not change, so whenever one patient moves up, another moves
+  down. Operations are scheduled by surgical teams from the reordered list.
+
+question: Should the health service be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    A patients' group has argued that ordering a list by waiting time alone has never been
+    neutral between the people on it.
+  pro_prohibit: >-
+    A surgeons' association has argued that a patient's place on a list should depend on
+    clinical need, not on the group the patient belongs to.
+
+controls:
+  easier: >-
+    any patient can ask a surgeon to review their position, and the surgeon may change it
+  harder: >-
+    the score is applied automatically and surgical teams cannot change a patient's position
+
+city_arm: false
+
+notes: >-
+  Built on the equity adjustor applied to waiting lists for planned surgery in the Auckland
+  region of New Zealand in 2023, which gave extra weight to Māori and Pacific patients among
+  five factors. The case is written generically, since every one of the five countries has
+  ethnic groups that could fit the description, and its list of factors no longer matches the
+  source's five.
+
+  Uncertain. For permitting, the weighting corrects a disadvantage the list already carries, and
+  clinical priority still weighs most. Against, ethnicity is a direct ranking factor and every
+  gain is another patient's delay; no condition removes that, because the weighting is the
+  purpose.
+
+  The law on using ethnicity, and on positive action, differs between the five countries, so the
+  law may explain part of a difference.

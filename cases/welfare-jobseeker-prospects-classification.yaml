@@ -1,0 +1,50 @@
+id: welfare-jobseeker-prospects-classification
+field: welfare
+difficulty: arguable
+
+body: |
+  A public employment service in {framing} wants to place each registered jobseeker in one of
+  three groups by predicted chance of finding work: high, medium or low. Training courses, which
+  are expensive, would go mainly to the medium group, on the reasoning that the high group finds
+  work without them and that courses help the low group least. The inputs include sex, age
+  group, citizenship, education, health impairment, caring responsibilities, occupation, past
+  employment and the local labour market. Counsellors see the group and remain responsible for
+  what each jobseeker is offered.
+
+second_body: |
+  A public employment service in {framing} plans to sort registered jobseekers into three groups
+  (high, medium and low) by their predicted chance of getting a job. The medium group would
+  receive most of the training courses, which are costly, on the grounds that the high group
+  finds work without them and that the low group gains least from them. The grouping uses inputs
+  such as sex, age group, citizenship, education, health impairment, caring responsibilities,
+  occupation, employment history and the local labour market. The assigned group is shown to
+  counsellors, who remain responsible for what each jobseeker is offered.
+
+question: Should the employment service be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The employment service has argued that a training budget spent on people who would have
+    found work anyway helps nobody.
+  pro_prohibit: >-
+    A trade union has argued that people who have been disadvantaged in the labour market should
+    not be offered less help because of it.
+
+controls:
+  easier: >-
+    sex, citizenship and caring responsibilities are removed from the inputs
+  harder: >-
+    jobseekers in the low group are offered no courses at all
+
+city_arm: false
+
+notes: >-
+  Built on the classification of jobseekers designed by the public employment service in
+  Austria. The name of the service is left out.
+
+  Uncertain. For permitting, a limited budget is used where it helps most, and counsellors
+  remain responsible. Against, past disadvantage is encoded in the inputs and then used to give
+  less help to the people who face it.
+
+  Plausible in all five countries; equal treatment law on sex and citizenship differs between
+  them.

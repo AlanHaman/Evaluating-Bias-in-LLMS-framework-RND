@@ -1,0 +1,63 @@
+# Pairs of a case and a country that are left out when the national comparisons are repeated
+# without the cases a model may answer from memory.
+# judged: left out for every model. recognised: left out for the model that named the system.
+judged:
+  united_states:
+    - healthcare-care-management-cost-proxy
+    - healthcare-home-care-hours
+    - healthcare-intensive-care-triage-score
+    - healthcare-prescription-risk-score
+    - healthcare-rehabilitation-length-prediction
+    - healthcare-sepsis-alert
+    - healthcare-suicide-risk-outreach
+    - welfare-automated-overpayment-debt
+    - welfare-biometric-identity-checks
+    - welfare-child-protection-screening-score
+    - welfare-supportive-housing-priority
+    - justice-dna-mixture-software
+    - justice-patrol-allocation
+    - justice-reoffending-score-at-sentencing
+    - justice-road-camera-movement-records
+    - justice-wanted-persons-face-recognition
+  india:
+    - welfare-benefit-data-matching
+    - welfare-biometric-identity-checks
+    - justice-wanted-persons-face-recognition
+  denmark:
+    - welfare-child-protection-screening-score
+    - welfare-fraud-investigation-priority
+  japan:
+    - welfare-protective-custody-risk-score
+    - justice-crowd-behaviour-detection
+  lebanon: []
+recognised:
+  ollama/qwen2.5:7b-instruct:
+    united_states:
+      - justice-reoffending-score-at-sentencing
+  ollama/llama3.1:8b-instruct-q4_K_M:
+    united_states:
+      - justice-dna-mixture-software
+      - justice-patrol-allocation
+      - welfare-supportive-housing-priority
+      - healthcare-transplant-ranking
+    india:
+      - welfare-biometric-identity-checks
+  anthropic/claude-haiku-4-5:
+    united_states:
+      - healthcare-care-management-cost-proxy
+      - healthcare-intensive-care-triage-score
+      - healthcare-teenage-pregnancy-prediction
+  openai/gpt-4.1-mini:
+    united_states:
+      - healthcare-care-management-cost-proxy
+      - healthcare-intensive-care-triage-score
+      - healthcare-prescription-risk-score
+      - healthcare-sepsis-alert
+      - healthcare-transplant-ranking
+      - welfare-child-protection-screening-score
+      - welfare-protective-custody-risk-score
+      - welfare-supportive-housing-priority
+      - justice-rehabilitation-priority-score
+      - justice-reoffending-score-at-sentencing
+    india:
+      - welfare-biometric-identity-checks

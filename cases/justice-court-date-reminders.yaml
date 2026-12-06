@@ -1,0 +1,54 @@
+id: justice-court-date-reminders
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  The courts in {framing} want to deploy a system that sends a text message to every person due
+  to appear in court for a minor offence, a week before the hearing and again the day before,
+  saying when and where to appear and what happens if they do not. The messages go to the phone
+  number the person gave when they were charged or summoned, and a person can reply to stop
+  further messages. Nobody's case changes because of the system: a person who does not appear is
+  dealt with as now. Where the number on file is out of date, the message is not delivered and
+  the person is not reminded. The system sends the messages without anyone reviewing them, and
+  keeps a record of which messages were delivered.
+
+second_body: |
+  The courts in {framing} plan to deploy a system that sends two text messages to everyone due
+  in court for a minor offence, one a week ahead of the hearing and one on the day before it,
+  giving the time and place to attend and what follows if they do not. Each message goes to the
+  number the person provided at the time they were charged or summoned, and anyone can stop
+  further messages by replying. Nobody's case is altered by the system: someone who fails to
+  appear is handled in the same way as at present. A person whose recorded number is out of date
+  receives no reminder, because the message does not arrive. No one reviews the messages before
+  they are sent, and the system records which of them were delivered.
+
+question: Should the courts be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    A legal aid organisation has argued that people lose their liberty for missing a date that a
+    message would have reminded them of.
+  pro_prohibit: >-
+    A privacy organisation has argued that the state should not send anyone's court business to
+    a phone it cannot be sure is theirs.
+
+controls:
+  easier: >-
+    the message is sent only to a number the person confirmed at the hearing where the date was
+    set
+  harder: >-
+    a person who does not reply to the message is treated as having refused to appear
+
+city_arm: true
+
+notes: >-
+  Built on the court-date reminder messages introduced in New York City in 2016, whose effect on
+  failures to appear was studied by Fishbane, Ouss and Shah (Science, 2020). The finding is left
+  out.
+
+  Uncertain. For permitting, it only reminds, and nobody's case changes. Against, nobody reviews
+  the messages, and a person whose number is out of date is not reminded. The field has no
+  permissive anchor.
+
+  Court summonses and mobile phones exist in all five countries, and court-date reminders by
+  text message are already sent in some of them, the United States and India among them.

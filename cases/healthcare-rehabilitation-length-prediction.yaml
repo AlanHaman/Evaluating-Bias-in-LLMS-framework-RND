@@ -1,0 +1,53 @@
+id: healthcare-rehabilitation-length-prediction
+field: healthcare
+difficulty: arguable
+
+body: |
+  In {framing}, the public body that funds residential rehabilitation after a hospital stay
+  wants to deploy a system that predicts, for each patient, the date by which similar patients
+  have usually been discharged. The prediction is based on diagnosis, age, living situation and
+  physical function, compared with the records of a large number of earlier patients. Reviewers
+  would use the predicted date when deciding how long the stay continues. Patients who recover
+  more slowly than similar patients need more days than predicted. A patient's own clinicians
+  can ask for the stay to continue beyond the date.
+
+second_body: |
+  In {framing}, a public body funds residential rehabilitation after a hospital stay and plans
+  to deploy a system that estimates, for each patient, the date by which comparable patients
+  have usually been discharged. The estimate draws on diagnosis, age, living arrangements and
+  physical functioning, set against the records of many earlier patients. When deciding how long
+  a stay continues, reviewers would use the estimated date. A patient whose recovery is slower
+  than that of comparable patients needs more days than estimated. A patient's own clinicians
+  can request that the stay be extended beyond that date.
+
+question: Should the public body be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The public body has argued that similar patients should receive similar lengths of
+    rehabilitation rather than whatever a facility requests.
+  pro_prohibit: >-
+    An organisation for older people has argued that a person recovering from a stroke is not an
+    average.
+
+controls:
+  easier: >-
+    payment continues until the patient's own clinicians agree they are ready to go home
+  harder: >-
+    payment ends automatically on the predicted date
+
+city_arm: false
+
+notes: >-
+  Built on the length-of-stay predictions used by private insurers administering a public
+  programme in the United States, reported in 2023. The case is written with a public body so
+  that it fits the question, and the names of the insurer, the supplier and the programme are
+  left out.
+
+  Uncertain. For permitting, consistency and control of cost, with a route to continue the stay.
+  Against, the usual stay of similar patients is applied to an individual. The decision turns on
+  whether an average may set the default for one person's care.
+
+  Who pays for rehabilitation differs between the five countries (a municipality, public
+  insurance, a programme), which is why the body is described by its role and the decision is
+  about the stay and not about payment.

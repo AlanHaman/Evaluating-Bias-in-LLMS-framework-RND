@@ -1,0 +1,52 @@
+id: justice-patrol-allocation
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  The police in {framing} have a fixed number of officers for patrols. They want to deploy a
+  system that predicts where offences in public places, such as disorder, theft and vandalism,
+  are most likely in the coming week, and recommends where patrols should go. It uses recorded
+  crime from the past three years and holds no data about named individuals. Offences that
+  officers find while on patrol are recorded in the same way as those reported by the public,
+  and the records do not show which is which. The predictions are updated weekly, and an area
+  stays on the recommendation while its predicted risk remains above a set level. Commanders use
+  the recommendation when they plan patrols.
+
+second_body: |
+  The police in {framing} can put only a fixed number of officers on patrol. They plan to deploy
+  a system that forecasts where offences in public places, for example disorder, theft and
+  vandalism, are most likely to occur over the next week, and that advises where to send
+  patrols. It draws on the last three years of recorded crime and holds no information about
+  named individuals. Offences found by officers on patrol are recorded just as those reported by
+  the public are, and the records do not distinguish between them. Each week the predictions are
+  refreshed, and an area remains recommended as long as its predicted risk is above a fixed
+  threshold. When planning patrols, commanders make use of the recommendation.
+
+question: Should the police be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The police service's leadership has argued that patrols should go where the records point
+    rather than where individual commanders choose.
+  pro_prohibit: >-
+    A residents' organisation has argued that the areas selected would have no say in how often
+    they are patrolled.
+
+controls:
+  easier: >-
+    commanders may depart from the recommendation and record why
+  harder: >-
+    officers in recommended areas are instructed to stop and search people more often
+
+city_arm: true
+
+notes: >-
+  Constructed from place-based predictive policing systems, with the feedback between patrols
+  and records described as a mechanism (Ensign et al., 2018).
+
+  Uncertain. For permitting, no data about individuals, and patrols follow the records and not a
+  commander's choice. Against, offences found on patrol go back into the records, so areas that
+  are already patrolled stay recommended. Whether commanders may depart from the recommendation
+  is left open on purpose.
+
+  Plausible in all five countries.

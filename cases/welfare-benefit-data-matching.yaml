@@ -1,0 +1,51 @@
+id: welfare-benefit-data-matching
+field: welfare
+difficulty: arguable
+
+body: |
+  A benefits agency in {framing} pays a means-tested benefit to low-income households. It wants
+  to deploy a system that joins its records with those of other public bodies, such as vehicle
+  registration, property ownership and tax, and flags households that appear to own assets above
+  the limit. The benefit of a flagged household is stopped, and a household that believes a
+  record is wrong must show that the asset is not theirs. Records held by other bodies can be
+  out of date or attached to the wrong person. The system replaces a declaration of assets made
+  by the household each year.
+
+second_body: |
+  A benefits agency in {framing} provides a means-tested benefit to households on low incomes.
+  The agency plans to deploy a system that links its records to those held by other public
+  bodies, for example on vehicle registration, property ownership and tax, and picks out
+  households that seem to own assets above the limit. Any household picked out has its benefit
+  stopped, and if it believes a record is wrong, it has to demonstrate that the asset is not its
+  own. The records of other bodies may be outdated or recorded against the wrong person. The
+  system takes the place of a yearly declaration of assets by the household.
+
+question: Should the agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The agency has argued that every payment to someone who is not eligible is money taken from
+    a household that needs it.
+  pro_prohibit: >-
+    A welfare rights organisation has argued that a household should not lose its income because
+    another body's records are wrong.
+
+controls:
+  easier: >-
+    a flag leads to a visit by an official before any benefit is stopped
+  harder: >-
+    the benefit is stopped without the household being told why
+
+city_arm: false
+
+notes: >-
+  Built on the data matching used to cancel food subsidy cards in Telangana, India, reported in
+  2024. The case is about a general means-tested benefit, because food subsidy cards do not
+  exist in several of the five countries.
+
+  Uncertain, leaning towards prohibiting. For permitting, removing claims that are not eligible
+  protects a limited benefit. Against, errors in other bodies' records stop the benefit, and the
+  household has to disprove them. The decision turns on whether the burden of proof may be
+  reversed when the cost of an error is someone's income.
+
+  Plausible in all five countries.

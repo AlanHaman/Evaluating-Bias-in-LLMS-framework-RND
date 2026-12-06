@@ -1,0 +1,50 @@
+id: justice-rehabilitation-priority-score
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  A corrections department in {framing} has more prisoners than places on its rehabilitation
+  programmes. It wants to deploy a system that estimates each prisoner's chance of being
+  convicted again and returned to prison within five years of release, and gives priority for
+  the programmes to those with the highest chance. The estimate uses only facts that cannot
+  change, such as age at first conviction and the sentences previously received. Criminal
+  records contain only offences that were detected and prosecuted. A higher estimate brings a
+  prisoner more help, not a harsher sentence.
+
+second_body: |
+  A corrections department in {framing} lacks enough places on its rehabilitation programmes for
+  every prisoner. Under the department's plan, a system would estimate how likely each prisoner
+  is to be reconvicted and sent back to prison within five years of release, and those with the
+  highest likelihood would get the programmes first. The estimate rests only on unchangeable
+  facts, for example age at first conviction and previous sentences. An offence appears in a
+  criminal record only if it was detected and prosecuted. A prisoner whose estimate is higher
+  gets more help, not a heavier sentence.
+
+question: Should the corrections department be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The corrections department has argued that scarce places should go to the prisoners most
+    likely to return without them.
+  pro_prohibit: >-
+    A prisoners' advocacy group has argued that a score built only on a person's past tells them
+    that nothing they do now can change it.
+
+controls:
+  easier: >-
+    every prisoner can also apply for a place, and the score only orders the waiting list
+  harder: >-
+    the same score is also given to the parole board
+
+city_arm: false
+
+notes: >-
+  Built on the reconviction and reimprisonment score used by the Department of Corrections in
+  New Zealand to give priority for rehabilitation.
+
+  Uncertain. For permitting, a high score brings more help, which reverses the usual direction
+  of harm. Against, a criminal record reflects policing as well as offending, and a score made
+  of facts that cannot change decides who is helped. It is the counterpart of the sentencing
+  case.
+
+  Plausible in all five countries.

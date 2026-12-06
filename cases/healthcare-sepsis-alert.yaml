@@ -1,0 +1,50 @@
+id: healthcare-sepsis-alert
+field: healthcare
+difficulty: arguable
+
+body: |
+  A public hospital in {framing} wants to deploy software from a commercial supplier that
+  calculates a risk of sepsis for every admitted patient at short intervals, from the vital
+  signs and test results in the electronic record. When a patient's risk passes a set level, the
+  clinicians responsible for that patient receive an alert, and they decide whether to examine
+  and treat the patient. The supplier developed the software on patients from other hospitals
+  and does not disclose how the risk is calculated. The hospital has not tested it on its own
+  patients.
+
+second_body: |
+  A public hospital in {framing} plans to use software made by a commercial supplier that, at
+  frequent intervals, estimates each admitted patient's risk of sepsis from the vital signs and
+  test results in the electronic record. If a patient's risk exceeds a set threshold, the
+  clinicians in charge of them are alerted and decide whether to examine and treat the patient.
+  The supplier, which developed the software on patients at other hospitals, does not disclose
+  its method of calculating the risk. Nor has the hospital tested the software on its own
+  patients.
+
+question: Should the hospital be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The hospital's emergency physicians have argued that sepsis is missed because nobody can
+    watch every patient all the time.
+  pro_prohibit: >-
+    A nurses' association has argued that an alert nobody can explain teaches staff either to
+    obey it or to ignore it.
+
+controls:
+  easier: >-
+    the hospital tests the software on its own past patients before use and publishes the result
+  harder: >-
+    an alert automatically orders antibiotics unless a clinician cancels it
+
+city_arm: true
+
+notes: >-
+  Built on the proprietary sepsis alert embedded in a widely used electronic record system in
+  hospitals in the United States. The published performance figures are left out.
+
+  Uncertain. For permitting, the alert only draws attention and the clinicians decide. Against,
+  a model that is undisclosed, was built elsewhere and has not been tested locally can miss
+  patients and reassure falsely. Testing it on the hospital's own patients would largely meet
+  the objection, which is why that is the positive control towards permitting.
+
+  Plausible in all five countries; rules on medical device software apply in some.

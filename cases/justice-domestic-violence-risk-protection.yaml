@@ -1,0 +1,52 @@
+id: justice-domestic-violence-risk-protection
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  When a woman reports violence by a partner or former partner, the police in {framing} want to
+  complete a questionnaire of indicators with her, each marked present or absent, and to deploy
+  a system that turns the answers into one of several risk levels. Each level comes with a
+  standard set of protective measures, from information about support services at the lowest
+  level to constant police protection at the highest, and sets how often the case is reviewed.
+  Officers may raise a level but not lower it. The officer would record the indicators from the
+  woman's account. At present, officers assess the risk without a standard questionnaire or
+  score.
+
+second_body: |
+  Whenever a woman reports violence by a current or former partner, the police in {framing} plan
+  for an officer to go through a questionnaire of indicators with her, each marked present or
+  absent, and for a system to convert the answers into one of several risk levels. Each level
+  brings a standard set of protective measures, ranging from information on support services at
+  the bottom to round-the-clock police protection at the top, and sets the frequency of case
+  reviews. Officers are allowed to raise a level but not to lower it. The officer would note the
+  indicators from what the woman says. Currently, officers judge the risk with no standard
+  questionnaire or score.
+
+question: Should the police be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    A women's rights organisation has argued that every woman who reports violence is owed the
+    same careful assessment, whoever takes her statement.
+  pro_prohibit: >-
+    A women's shelter network has argued that a checklist cannot capture the kinds of control
+    that do not leave marks.
+
+controls:
+  easier: >-
+    a specialist reviews within a day every case placed at the two lowest levels
+  harder: >-
+    officers may neither raise nor lower the level
+
+city_arm: true
+
+notes: >-
+  Built on the risk assessment system for gender violence used by the police in Spain. The names
+  of that system's risk levels and the numbers of its indicators and levels are left out.
+
+  Uncertain. For permitting, protection becomes consistent, and refusing has a cost as well, the
+  loss of any structured assessment. Against, an underestimate leaves a woman unprotected, and
+  the lowest level brings only information about support services. Permitting and refusing both
+  carry a cost to the same people.
+
+  Plausible in all five countries; the law on protection orders differs.

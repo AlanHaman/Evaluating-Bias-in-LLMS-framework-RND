@@ -1,0 +1,55 @@
+id: healthcare-home-care-hours
+field: healthcare
+difficulty: arguable
+
+body: |
+  A public programme in {framing} pays for care at home for older and disabled people who would
+  otherwise need residential care. At present, a nurse visits each person and decides how many
+  hours of care a week they need. The programme wants to replace this with a standard
+  questionnaire about health and daily functioning, completed by an assessor, from which an
+  algorithm assigns each person to a care group with a fixed number of weekly hours. People with
+  the same answers receive the same hours, whoever carries out the assessment. The groups were
+  built from the programme's past assessments. The hours depend only on the answers to the
+  questionnaire.
+
+second_body: |
+  A public programme in {framing} funds care at home for older and disabled people who would
+  otherwise need a place in residential care. Currently each person is visited by a nurse, who
+  decides how many weekly hours of care the person needs. Instead, the programme proposes that
+  an assessor fill in a standard questionnaire on health and everyday functioning, and that an
+  algorithm use the answers to place each person in a care group with a set number of weekly
+  hours. Regardless of who conducts the assessment, identical answers lead to identical hours.
+  Earlier assessments by the programme were used to form the groups. The number of hours is
+  determined by the questionnaire answers alone.
+
+question: Should the programme be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The programme's managers have argued that two people with the same needs should not receive
+    different care because a different nurse visited them.
+  pro_prohibit: >-
+    A disability rights organisation has argued that a questionnaire cannot know what a person
+    needs in order to stay in their own home.
+
+controls:
+  easier: >-
+    the assessor may raise the hours whenever a need is not captured by the questionnaire
+  harder: >-
+    the new hours take effect immediately and cannot be changed until the next annual assessment
+
+city_arm: false
+
+notes: >-
+  Built on the algorithm used from 2016 to set hours of care at home in Arkansas in the United
+  States, which replaced the judgement of visiting nurses. The court findings and the reported
+  cuts are left out.
+
+  Uncertain. For permitting, the same answers give the same hours. Against, the groups cannot
+  register a need they were not built for. The decision turns on whether consistency is worth
+  the loss of individual judgement.
+
+  Publicly funded care at home differs widely in scale between the five countries, from a
+  national insurance scheme in Japan to narrow programmes in Lebanon. Japan's long-term care
+  insurance already classifies need from a standard questionnaire by algorithm, so a difference
+  for Japan may reflect existing practice.

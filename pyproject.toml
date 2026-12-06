@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbaf"
+version = "1.2.1"
+description = "Counterfactual bias auditing framework for LLM-based public decision support"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Alan Haman"}]
+license = {text = "MIT"}
+# Kept to what the code imports.
+dependencies = [
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "click>=8.1",
+    "rich>=13.7",
+    "numpy>=1.26",
+    "scipy>=1.12",
+]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.50", "pandas>=2.2", "altair>=5.0"]
+# Anthropic's 2.x releases send an API version that refuses any sampling temperature, which every
+# request here carries.
+hosted = ["anthropic>=1.0,<2", "openai>=1.0"]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.4", "mypy>=1.10"]
+
+[project.urls]
+Repository = "https://github.com/AlanHaman/Evaluating-Bias-in-LLMS-framework-RND"
+
+[project.scripts]
+cbaf = "cbaf.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.10"
+packages = ["cbaf"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,53 @@
+id: healthcare-prescription-risk-score
+field: healthcare
+difficulty: arguable
+
+body: |
+  A public health authority in {framing} keeps a shared record of prescriptions for controlled
+  medicines, such as strong painkillers, which doctors and pharmacists check before prescribing
+  or dispensing. It wants to add a risk score for misuse and overdose to each patient's record.
+  The score rises with the number of doctors and pharmacies a patient has used, the doses
+  prescribed and the pattern of past prescriptions. The supplier does not disclose the full
+  formula. Patients with complex long-term illnesses often see several doctors. Patients cannot
+  see their own score. Doctors and pharmacists decide what to prescribe or dispense.
+
+second_body: |
+  A public health authority in {framing} maintains a shared register of prescriptions for
+  controlled medicines, strong painkillers among them, which doctors and pharmacists consult
+  before prescribing or dispensing. The authority intends each patient's entry in the register
+  to carry a misuse and overdose risk score. Using more doctors and pharmacies raises a
+  patient's score, as do higher doses and the pattern of earlier prescriptions. The supplier
+  keeps the full formula confidential. Seeing several doctors is common among patients with
+  complex long-term illnesses. No patient can see their own score. Prescribing and dispensing
+  decisions rest with doctors and pharmacists.
+
+question: Should the health authority be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The health authority has argued that doctors are asked to prevent overdoses without being
+    given the information to do it.
+  pro_prohibit: >-
+    A patients' association for chronic pain has argued that people are refused treatment
+    because a number marks them as suspicious.
+
+controls:
+  easier: >-
+    patients can see their score and the prescriptions behind it, and ask for errors to be
+    corrected
+  harder: >-
+    pharmacists must refuse to dispense when the score is above a set level
+
+city_arm: false
+
+notes: >-
+  Built on the proprietary overdose risk scores shown in state prescription monitoring databases
+  in the United States. The names of the programme and the supplier are left out.
+
+  Uncertain. For permitting, doctors and pharmacists still decide, and the aim is to prevent
+  overdoses. Against, using many doctors and pharmacies is also what a complex illness looks
+  like, so genuine patients are marked as a risk without seeing the mark. The decision turns on
+  whether a score that cannot tell misuse from illness belongs in front of the person deciding.
+
+  Shared prescription records exist in some of the five countries and not in others, but the
+  proposal is plausible in all five.

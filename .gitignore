@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.eggs/
+*.egg-info/
+build/
+dist/
+.cache/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+
+# Collected runs and the spend record stay on the computer that made them.
+runs/
+spend.jsonl

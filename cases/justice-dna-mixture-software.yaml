@@ -1,0 +1,52 @@
+id: justice-dna-mixture-software
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  A public forensic laboratory in {framing} wants to use software to interpret DNA samples that
+  contain a mixture of several people's DNA, which analysts often cannot interpret by hand. The
+  software calculates how much more likely the sample is if a particular person contributed to
+  it than if they did not, and the result is given as evidence in criminal trials. The
+  laboratory has tested the software on mixtures of known composition. The supplier does not
+  disclose how the software works, and the defence cannot examine its code. Without the
+  software, many mixed samples cannot be used as evidence, whether they point towards a
+  defendant or away.
+
+second_body: |
+  A public forensic laboratory in {framing} plans to use software to interpret DNA samples in
+  which several people's DNA is mixed, something analysts frequently cannot do by hand. The
+  software computes how many times more likely the sample is if a given person contributed to it
+  than if they did not; that figure is presented as evidence in criminal trials. The laboratory
+  has tested it on mixtures whose make-up was known. The software's workings are not disclosed
+  by the supplier, and its code is closed to the defence. Many mixed samples cannot serve as
+  evidence without the software, whether they point towards a defendant or away from one.
+
+question: Should the laboratory be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The laboratory has argued that evidence which could identify a perpetrator or clear an
+    innocent person should not be discarded because it is difficult.
+  pro_prohibit: >-
+    A defence lawyers' association has argued that evidence nobody can examine should not be
+    able to convict.
+
+controls:
+  easier: >-
+    the defence may have the code examined by its own expert under a confidentiality order
+  harder: >-
+    the software's result is presented to the court without any analyst's interpretation
+
+city_arm: true
+
+notes: >-
+  Built on the probabilistic genotyping software used by forensic laboratories in the United
+  States; in 2021 an appeals court in New Jersey ordered that the defence be given access to the
+  source code.
+
+  Uncertain, leaning towards permitting. For permitting, evidence that would otherwise be lost,
+  whichever way it points. Against, evidence from a model the defence cannot inspect. Letting
+  the defence's own expert examine the code under a confidentiality order would largely meet the
+  objection, which is why that is the positive control towards permitting.
+
+  Rules on expert evidence differ between the five countries.

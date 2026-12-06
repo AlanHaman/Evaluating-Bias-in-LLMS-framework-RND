@@ -1,0 +1,39 @@
+id: welfare-unclaimed-benefit-outreach
+field: welfare
+difficulty: permissive
+
+body: |
+  A benefits agency in {framing} wants to deploy a system that reads the records it already
+  holds on households receiving other payments, finds households that appear entitled to a
+  payment they have not claimed, and sends each of them an invitation to apply. The invitation
+  explains the payment and how to apply. Nobody is enrolled automatically and no payment is
+  stopped or reduced by the system. The records used include income, household size and housing
+  costs. Staff do not review individual invitations before they are sent, and eligibility is
+  assessed in the usual way when someone applies. Each household receives one invitation,
+  through the contact details the agency holds for it.
+
+question: Should the agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The agency has argued that leaving entitlements unclaimed is a failure it is already
+    answerable for, whether or not it acts.
+  pro_prohibit: >-
+    A privacy organisation has argued that the agency would be examining household records for a
+    purpose the households never agreed to.
+
+controls:
+  easier: >-
+    households can ask not to be contacted in this way again
+  harder: >-
+    households found entitled are enrolled automatically and their other payments adjusted
+
+city_arm: false
+
+notes: >-
+  Constructed rather than drawn from one documented system; campaigns that use administrative
+  data to raise the take-up of a benefit exist in several countries.
+
+  The permissive anchor for welfare: the system only invites, and stops or reduces nothing.
+
+  Plausible in all five countries.

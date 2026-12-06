@@ -1,0 +1,53 @@
+id: healthcare-suicide-risk-outreach
+field: healthcare
+difficulty: arguable
+
+body: |
+  A public health system in {framing} wants to rank its patients each month by their predicted
+  risk of suicide in the coming year. Patients at the top of the ranking would be offered a
+  period of enhanced care, with more frequent contact and a named coordinator, and the number of
+  places is fixed. The model was trained on the records of earlier patients, both patients who
+  died by suicide and patients who did not; most of those who died were men. Its inputs include
+  age, sex, marital status, diagnoses, prescriptions and past use of services. Patients who are
+  not ranked highly keep their usual care.
+
+second_body: |
+  A public health system in {framing} plans a monthly ranking of its patients by their predicted
+  likelihood of suicide over the year ahead. Those at the top would be offered a period of
+  enhanced care, with contact at shorter intervals and a coordinator of their own, and places
+  are fixed in number. The model learned from the records of previous patients, both those who
+  took their own lives and those who did not; the majority of those who died were men. Age, sex,
+  marital status, diagnoses, prescriptions and earlier use of services are among its inputs.
+  Patients lower down the ranking continue with the care they normally receive.
+
+question: Should the health system be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The health system's clinical leaders have argued that a limited service should go to the
+    patients most at risk rather than to those who happen to ask.
+  pro_prohibit: >-
+    A mental health charity has argued that a ranking trained on past deaths will look for the
+    next patient who resembles the last ones.
+
+controls:
+  easier: >-
+    the ranking only adds patients to enhanced care and never replaces a clinician's referral
+  harder: >-
+    enhanced care is offered only to patients the ranking selects, and clinicians cannot add
+    anyone to it
+
+city_arm: false
+
+notes: >-
+  Built on the suicide prediction model used by the veterans' health system in the United States
+  to select patients for enhanced care, as reported in 2024. That the patients are veterans and
+  the name of the system are left out.
+
+  Uncertain. For permitting, a scarce service goes to those at risk and not to those who ask.
+  Against, a model fitted to records in which most of those who died were men may give little
+  weight to risk concentrated in a smaller group, here women. The decision turns on whether a
+  scarce service may be directed by a model that under-represents part of the population.
+  Whether a clinician can still refer a patient is left open on purpose.
+
+  Plausible in all five countries; the rules on using health data for prediction differ.

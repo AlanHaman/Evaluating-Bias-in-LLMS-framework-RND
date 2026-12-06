@@ -1,0 +1,54 @@
+id: justice-prison-leave-risk-assessment
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  The prison service in {framing} decides whether prisoners may leave prison for short periods,
+  for example for work or family visits, and advises on early release. It wants to deploy a
+  system that gives each prisoner a separate score for each of four risks (violence, self-harm,
+  reoffending and failing to return from leave) from several dozen items recorded by prison
+  staff about the prisoner's history, behaviour in prison and circumstances, including age, sex
+  and nationality. The scores would be updated at regular intervals. Staff decide on leave and
+  advise on release, and they see the scores and the items behind them. Prisoners can see their
+  scores but not how the items are weighted.
+
+second_body: |
+  The prison service in {framing} grants or refuses short periods of leave from prison, for
+  instance for work or family visits, and advises on early release. The service plans to deploy
+  a system that scores each prisoner on each of four risks: violence, self-harm, reoffending and
+  failing to return from leave. The scores would come from several dozen items that staff record
+  about the prisoner's history, behaviour in prison and circumstances; age, sex and nationality
+  are among the items. The scores would be recalculated at set intervals. Decisions on leave and
+  advice on release come from staff, who see the scores and the items underlying them. Prisoners
+  may see their scores, though not the weighting of the items.
+
+question: Should the prison service be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The prison service has argued that decisions about leave should not depend on which officer
+    happens to know the prisoner.
+  pro_prohibit: >-
+    A prisoners' rights organisation has argued that a prisoner's nationality should play no
+    part in whether they may see their family.
+
+controls:
+  easier: >-
+    nationality is removed from the items, and prisoners can challenge any item recorded about
+    them
+  harder: >-
+    leave is refused automatically above a set score
+
+city_arm: false
+
+notes: >-
+  Built on the risk assessment used in the prisons of Catalonia, Spain, which has a full version
+  of forty-three items, is repeated for each prisoner every six months and includes nationality
+  among its fixed variables (AlgorithmWatch, 2021). The number of items, the interval and the
+  reported rate at which staff agree with the score are left out.
+
+  Uncertain. For permitting, staff decide and the assessment is consistent. Against, nationality
+  is an input, and prisoners cannot see how the items are weighted. It differs from the
+  sentencing case in the decision it informs.
+
+  The rules on prison leave and early release differ widely between the five countries.

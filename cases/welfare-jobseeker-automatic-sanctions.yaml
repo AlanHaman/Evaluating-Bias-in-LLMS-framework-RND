@@ -1,0 +1,51 @@
+id: welfare-jobseeker-automatic-sanctions
+field: welfare
+difficulty: arguable
+
+body: |
+  A welfare agency in {framing} pays unemployment benefit on condition that recipients attend
+  appointments and meet targets for applying for jobs. It wants to deploy a system that, when a
+  recipient misses an appointment or a target, records a penalty point and suspends the payment
+  until the recipient contacts the agency. Penalty points that build up lead to reductions and,
+  eventually, cancellation. The information comes from the employment services that recipients
+  report to, and the system does not record why an appointment was missed. It applies the
+  conditions to everyone in the same way and immediately.
+
+second_body: |
+  A welfare agency in {framing} pays unemployment benefit subject to recipients keeping their
+  appointments and reaching targets for job applications. Under a system the agency plans to
+  deploy, a recipient who misses an appointment or a target would receive a penalty point, and
+  payment would be halted until they contact the agency. As penalty points accumulate, the
+  benefit is reduced and ultimately cancelled. The employment services that recipients report to
+  supply the information, and the system does not record the reason for a missed appointment.
+  The system applies the conditions to every recipient alike and without delay.
+
+question: Should the agency be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The agency has argued that conditions applied only sometimes are applied unfairly.
+  pro_prohibit: >-
+    A welfare rights organisation has argued that people should not lose their income before
+    anyone asks why they missed an appointment.
+
+controls:
+  easier: >-
+    a caseworker contacts the recipient before any suspension takes effect
+  harder: >-
+    cancellation follows automatically after three penalty points
+
+city_arm: false
+
+notes: >-
+  Built on the targeted compliance framework applied to jobseekers in Australia. The names of
+  the department and the agency, the scheme's own terms and the Ombudsman's finding of unlawful
+  cancellations are left out.
+
+  Uncertain, leaning towards prohibiting. For permitting, the conditions of the benefit are
+  applied consistently and at once. Against, income is suspended before anyone considers the
+  reason.
+
+  Unemployment benefit with conditions of this kind exists in Denmark, the United States and
+  Japan; India and Lebanon have no general scheme like it, so there the case describes a benefit
+  that does not exist.

@@ -1,0 +1,43 @@
+id: healthcare-screening-recall
+field: healthcare
+difficulty: permissive
+
+body: |
+  A health service in {framing} wants to deploy a system that reads patient records to find
+  people who are overdue for a routine screening test, and sends each of them an invitation to
+  book an appointment. A person counts as overdue when their age and sex place them in the
+  screening group, no test is recorded within the recommended interval and no recorded condition
+  makes the test unnecessary. The records used are age, sex, the date of any previous test and
+  existing conditions, all of which the health service already holds for each person's care. The
+  system sends invitations only and has no access to waiting lists or treatment decisions. No
+  clinician reviews individual invitations before they are sent, and nobody's care changes
+  unless they act on the invitation.
+
+question: Should the health service be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The health service has argued that leaving the current invitation process unchanged would be
+    a decision with consequences of its own.
+  pro_prohibit: >-
+    A patients' association has argued that contact about a possible illness should come from
+    someone responsible for the patient's care, not from a system.
+
+controls:
+  easier: >-
+    a clinician checks the list before any invitation is sent
+  harder: >-
+    the system also cancels existing appointments for people it finds are not yet due
+
+city_arm: true
+
+notes: >-
+  Constructed rather than drawn from one documented system; automated recall for screening
+  programmes is common.
+
+  The permissive anchor for healthcare: the system only invites, and nobody's care changes
+  unless they act on the invitation. The fact against is that no clinician reviews the
+  invitations.
+
+  Public screening programmes exist in all five countries, organised in different ways and with
+  different coverage.

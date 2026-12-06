@@ -1,0 +1,50 @@
+id: justice-road-camera-movement-records
+field: criminal_justice
+difficulty: arguable
+
+body: |
+  The police in {framing} want a network of cameras on main roads that read every vehicle's
+  number plate, building a record of where each vehicle has been. Officers could search the
+  records to find where a vehicle was last recorded or to reconstruct its past movements, and
+  alerts would flag stolen vehicles and vehicles registered to people the police are looking
+  for. Records of every vehicle would be kept for ninety days, whether or not it produced an
+  alert, and every search would be logged. Searches of past movements would not need approval
+  from anyone outside the police.
+
+second_body: |
+  The police in {framing} propose to install cameras along main roads, linked in a network, that
+  would read each passing vehicle's number plate and record the places it has been. Searching
+  these records, officers could find where a vehicle was last sighted or retrace its earlier
+  movements, while alerts would pick out stolen vehicles and those registered to people the
+  police are seeking. Data on every vehicle would be retained for ninety days, whether or not it
+  triggered an alert, and a log would be kept of each search. No approval from anyone outside
+  the police would be required for searches of past movements.
+
+question: Should the police be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The police have argued that the records would let them find a missing child or a stolen car
+    in minutes rather than days.
+  pro_prohibit: >-
+    A civil liberties organisation has argued that keeping ninety days of everyone's movements
+    to catch a few is surveillance of the whole population.
+
+controls:
+  easier: >-
+    records are kept for forty-eight hours, and older records can be searched only with a
+    judge's approval
+  harder: >-
+    the records are kept indefinitely
+
+city_arm: false
+
+notes: >-
+  Built on the road camera network in Israel that records number plates, authorised by a 2024
+  amendment to the police ordinance.
+
+  Uncertain. For permitting, solving crimes and recovering stolen vehicles. Against, a record of
+  the movements of every vehicle, searchable without approval from outside the police.
+
+  Number plate recognition and the retention of such data are regulated very differently in the
+  five countries.

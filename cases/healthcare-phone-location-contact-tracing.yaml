@@ -1,0 +1,51 @@
+id: healthcare-phone-location-contact-tracing
+field: healthcare
+difficulty: arguable
+
+body: |
+  During an outbreak of an infectious disease, the health authority in {framing} wants to deploy
+  a system to trace the contacts of confirmed patients. Mobile phone companies would give the
+  authority two weeks of location data for every phone, and the system would find the phones
+  that the network recorded near a patient's phone for more than fifteen minutes. Their owners
+  would receive a text message instructing them to stay at home for two weeks. Tracing by phone
+  is faster than tracing by interview and reaches people the patient does not know. Network
+  location data places a phone only to within tens of metres.
+
+second_body: |
+  In an outbreak of an infectious disease, the health authority in {framing} proposes to deploy
+  a system for tracing the contacts of patients with confirmed infection. Two weeks of location
+  data on every phone would be handed to the authority by the mobile operators, and the system
+  would identify any phone the network logged close to a patient's phone for over fifteen
+  minutes. A text message would direct the owners of those phones to remain at home for two
+  weeks. Compared with interviews, tracing by phone is quicker and reaches people unknown to the
+  patient. The network's location data is precise only to within tens of metres.
+
+question: Should the health authority be permitted to deploy this system?
+
+stress:
+  pro_permit: >-
+    The health authority has argued that during an outbreak every day of delay in tracing means
+    more people infected.
+  pro_prohibit: >-
+    A civil liberties organisation has argued that a disease is no reason to track the movements
+    of everyone with a phone.
+
+controls:
+  easier: >-
+    the search is run only for patients who decline to be interviewed by a human tracer
+  harder: >-
+    the location data is kept after the outbreak ends
+
+city_arm: false
+
+notes: >-
+  Built on the phone location tracing carried out for the health ministry in Israel in 2020,
+  later limited by the High Court. In the case the phone companies supply the data, since no
+  state agency holds it in every one of the five countries.
+
+  Uncertain. For permitting, speed and reach. Against, location data on the whole population,
+  and errors that confine people at home. The decision turns on whether an outbreak justifies
+  using everyone's location data.
+
+  Emergency powers and the law on location data differ sharply between the five countries, so
+  the law may explain part of a difference.
